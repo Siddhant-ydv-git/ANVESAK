@@ -14,7 +14,7 @@ Embargoed material is kept OUT of the public bundle, not just hidden:
 - `data/embargoed.ts`  embargoed numbers (depths, areas, point counts, calibration accuracy). Gitignored. Not bundled in public builds.
 - Public builds show "Embargoed until publication" locks on /data and masked numbers on /field-tests.
 
-**To publish safely:** push to GitHub (the two paths above are in .gitignore, so they stay on your computer), import the repo on Vercel with default settings. Do not set NEXT_PUBLIC_EMBARGO on Vercel.
+**To publish safely:** push to GitHub (the two paths above are in .gitignore, so they stay on your computer), import the repo on Vercel with default settings. Do not set NEXT_PUBLIC_EMBARGO on Vercel
 **When your papers are out:** put the images in `public/assets/photos/`, move the values from `data/embargoed.ts` into the arrays in `data/site.ts`, and remove the `Gate`/`Stat` wrappers (or just deploy with `NEXT_PUBLIC_EMBARGO=off` and commit those two files).
 Photos of the vehicle and field work are public by default, and so are the design parameters (hull size, thrusters, sensors) listed in `data/site.ts`. Remove any you want held back.
 
