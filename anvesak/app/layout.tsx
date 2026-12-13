@@ -16,6 +16,12 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: "ANVESAK: A USV System for Bathymetry and Terrain Mapping", template: "%s · ANVESAK" },
   description: site.description,
+  icons: {
+    icon: [
+      { url: "/favicon.png", type: "image/png", sizes: "180x180" },
+      { url: "/assets/anvesak-usv.png", type: "image/png", sizes: "700x500" },
+    ],
+  },
   openGraph: { title: "ANVESAK", description: site.description, type: "website", siteName: "ANVESAK" },
   twitter: { card: "summary_large_image", title: "ANVESAK", description: site.description },
 };

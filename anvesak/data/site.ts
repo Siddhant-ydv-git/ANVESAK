@@ -13,7 +13,7 @@ export const em = (n: string) => "/assets/embargoed/" + n + ".jpg";
 export const site = {
   url: "https://anvesak.vercel.app", // TODO real domain
   description: "ANVESAK is a student-built unmanned surface vehicle that maps lakes, reservoirs and rivers in Nepal with SONAR and LiDAR. Built at Pulchowk Campus, Tribhuvan University.",
-  email: "hello@your-domain.example", // TODO
+  email: "siddhantyadav2930@gmail.com",
   portfolio: "https://siddhantyadav.vercel.app", blueRobotics: "https://bluerobotics.com",
 };
 
@@ -108,18 +108,13 @@ export const nav = [["Home", "/"], ["Journey", "/journey"], ["Engineering", "/en
 export const lead = {
   name: "Siddhant Yadav", role: "Team lead", photo: "/assets/people/siddhant.jpg",
   paras: [
-    "It began on a rainy July night in 2024. I fell asleep to the sound of the monsoon, and woke up to news that two buses had been swept into the Trishuli River. Nobody could find them. That morning, a question started following me: what if we could see beneath the river's surface?",
-    "The question became an idea, and the idea became meetings. We talked to representatives of the people and organizations who could help, we formed a team, and we worked out how to find the resources we needed. Then the team worked tirelessly for the whole year.",
-    "Within that one year ANVESAK was not just built, it was tested in major water bodies across Nepal: from a swimming pool to Kulekhani, Taudaha, the Trishuli, the Narayani and Phewa Lake.",
+    "It began on a rainy July night in 2024. That monsoon night in Thapagaun, Kathmandu. In my room, I was running an online SEDS-Pulchowk meeting, and the talk kept drifting to the rain. My window was open on purpose: a cool breeze, small splashes, the sound of rainfall. I slept peacefully. Next morning, we woke up to news that two public buses carrying more than 65 people had been swept into the Trishuli River that night. Nepal Army Force, NDRRMA and rescue agencies searched extensively. The buses could not be located.",
+    "A question started following me: what if we could see beneath the river's surface? What if an accessible platform could map underwater terrain, find submerged objects and give rescuers useful geography?",
+    "The question became an idea, and the idea became meetings, and meeting became project. I talked with our department head, and faculties. We conducted several meetings with representatives of the organizations who could help. Next semester, I formed a team and proposed ANVESAK as a final year engineering project. An unmanned surface vehicle with SONAR for what is below and LiDAR for what is around. We worked out how to find the resources, guidance and experties we needed. Then the team worked tirelessly for the whole year.",
+    "Within that one year ANVESAK was not just built, it was tested in major water bodies across Nepal: from lab to a swimming pool to Kulekhani to Taudaha to the Trishuli to the Narayani and Phewa Lake.",
     "Welcome to the ANVESAK site. Keep your paddle ready and flow with the ANVESAK journey.",
   ],
 };
-export const story = [
-  { t: "The rain", d: "A monsoon night in Thapagaun, Kathmandu. I was running a SEDS-Pulchowk meeting, and the talk kept drifting to the rain. My window was open on purpose: a cool breeze, small splashes, the sound of rainfall. I slept peacefully." },
-  { t: "The morning after", d: "Two public buses carrying more than 65 people had been swept into the Trishuli River overnight. Nepal's security forces and rescue agencies searched extensively. The buses could not be located." },
-  { t: "The question", d: "What if we could see beneath the river's surface? What if an accessible platform could map underwater terrain, find submerged objects and give rescuers useful geography?", hot: true },
-  { t: "The beginning", d: "An unmanned surface vehicle with SONAR for what is below and LiDAR for what is around. That idea became ANVESAK, built by four Mechanical Engineering students at Pulchowk Campus." },
-];
 export const problems = [
   { t: "We can't see underwater", d: "Information about the underwater terrain of Nepal's water bodies is limited. Traditional surveys are dangerous, slow, expensive and often impractical in deep or muddy water." },
   { t: "Rescue works blind", d: "Vehicles have repeatedly fallen into the Trishuli during accidents, floods and landslides. Searchers rely on visual searches and simple tools, with no map of the riverbed." },

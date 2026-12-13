@@ -279,31 +279,14 @@ export function Contact() {
 export function Footer() {
   const l = [["Home", "/"], ["Journey", "/journey"], ["Engineering", "/engineering"], ["Field tests", "/field-tests"], ["Gallery", "/gallery"], ["Team", "/team"], ["Coverage", "/coverage"], ["What's next", "/whats-next"]];
   return (
-    <footer className="mt-10 rounded-t-[2.5rem] bg-ink px-5 py-14 text-sm text-white">
+    <footer className="relative z-10 mt-10 rounded-t-[2.5rem] bg-ink px-5 py-14 text-sm text-white">
       <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-3">
         <div><Logo /><p className="mt-3 text-white/70">A USV System for Bathymetry and Terrain Mapping.</p><p className="mt-1 text-white/70">Built at Pulchowk Campus, Institute of Engineering, Tribhuvan University, Nepal.</p></div>
         <div className="grid grid-cols-2 gap-1">{l.map(([t, h]) => <Link key={h} href={h} className="hover:underline">{t}</Link>)}</div>
-        <div className="grid content-start gap-1"><a href={site.blueRobotics} target="_blank" rel="noopener noreferrer" className="hover:underline">Blue Robotics</a>
+        <div className="grid content-start gap-1"><p className="font-bold">Contact:</p>
           <a href={site.portfolio} target="_blank" rel="noopener noreferrer" className="hover:underline">Siddhant Yadav&apos;s portfolio</a><a href={"mailto:" + site.email} className="hover:underline">{site.email}</a></div>
       </div>
       <div className="mx-auto mt-10 flex max-w-7xl flex-wrap items-center justify-between gap-3 text-white/60"><p>© {new Date().getFullYear()} ANVESAK Project Team</p><CursorToggle /></div>
     </footer>
-  );
-}
-
-import { story } from "@/data/site";
-export function StoryCards() {
-  return (
-    <Sec id="story" className="bg-sage">
-      <Head kicker="The story" title="The night it began" intro="In my own words, a little longer." />
-      <div className="grid gap-5 md:grid-cols-2">
-        {story.map((c, i) => (
-          <article key={c.t} className={"reveal rounded-3xl p-7 shadow-soft " + (c.hot ? "bg-flame text-ink" : "bg-paper")}>
-            <p className={"font-display text-5xl " + (c.hot ? "text-ink/40" : "text-flame")}>0{i + 1}</p><h3 className="mt-1 text-2xl">{c.t}</h3>
-            <p className={"mt-3 text-lg leading-relaxed " + (c.hot ? "text-ink" : "text-ink/80")}>{c.d}</p>
-          </article>
-        ))}
-      </div>
-    </Sec>
   );
 }
